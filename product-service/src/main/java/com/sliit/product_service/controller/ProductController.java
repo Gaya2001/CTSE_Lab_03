@@ -31,6 +31,7 @@ public class ProductController {
         return repository.findById(id).orElse(null);
     }
 
+
     @DeleteMapping("/{id}")
     public void deleteProduct(@PathVariable Long id) {
         repository.deleteById(id);
